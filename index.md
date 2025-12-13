@@ -11,7 +11,7 @@ layout: home
 
 ——由小盒子团队组成的开发团队
 
-## 小盒子团队成员
+## 小盒子团队核心成员
 
 [吾家小狐](/people/吾家小狐.html) 维护 (前全栈主力，外部原因和身体原因不能继续履行职责)
 
@@ -19,11 +19,13 @@ layout: home
 
 Donvie 前端主力开发
 
-sinfYuke 小盒子社区风气管理
-
 盐酸聚六亚甲基胍(XD) 策划
 
 CH盐哥养的九尾猫 美术
+
+## 参与贡献成员
+
+sinfYuke 小盒子社区风气管理(前核心成员，目前因未知原因退出)
 
 ## 小盒子团队，社区成员，用户可通过[Github pr](https://github.com/shunianssy/sbox-docs)补充相关信息
 
